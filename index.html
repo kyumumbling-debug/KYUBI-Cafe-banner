@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -23,11 +24,11 @@
       background-position: center;
     }
 
-    /* 유튜브 영상 (60px 아래로 이동) */
+    /* 유튜브 영상 */
     .youtube-frame {
       position: absolute;
       left: 100px;
-      top: 431px; /* 기존 585 → +60 */
+      top: 431px;
       width: 625px;
       height: 340px;
       border: 3px solid #9cb7fc;
@@ -44,13 +45,13 @@
       z-index: 3;
     }
 
-    /* 상단 줄 (좌상단 유튜브 / 우상단 치지직 /) */
-    .youtube { left: 150px; top: 80px; width: 80px; height: 80px; } /* 유튜브 */
-    .chzzk { left: 600px; top: 80px; width: 80px; height: 80px; }     /* 치지직 */
+    /* 상단 줄 */
+    .youtube { left: 150px; top: 80px; width: 80px; height: 80px; }
+    .chzzk { left: 600px; top: 80px; width: 80px; height: 80px; }
 
-    /* 하단 줄 (좌하단 X / 우하단 다시보기 ) */
-    .x { left: 150px; top: 250px; width: 80px; height: 80px; } /* X(트윗) */
-    .replay { left: 600px; top: 250px; width: 80px; height: 80px; } /* 다시보기 */
+    /* 하단 줄 */
+    .x { left: 150px; top: 250px; width: 80px; height: 80px; }
+    .replay { left: 600px; top: 250px; width: 80px; height: 80px; }
   </style>
 </head>
 <body>
@@ -58,33 +59,15 @@
     <!-- 유튜브 영상 -->
     <div class="youtube-frame">
       <iframe width="100%" height="100%"
-              src="https://www.youtube.com/embed/9VqY4Z5BAmA"
+              src="https://www.youtube.com/embed/XMH8UhQ-zL4"
               frameborder="0" allowfullscreen></iframe>
     </div>
 
     <!-- 클릭 가능한 영역들 -->
     <a class="hotspot chzzk" href="https://chzzk.naver.com/28cbc9a7f252b4bccf6fc479caca686e" target="_blank"></a>
     <a class="hotspot x" href="https://x.com/kyumumbling" target="_blank"></a>
-
     <a class="hotspot youtube" href="https://www.youtube.com/channel/UCAjwb0NQKBFpUtQZKDyH_eg" target="_blank"></a>
     <a class="hotspot replay" href="https://www.youtube.com/@Kyumumbling" target="_blank"></a>
   </div>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
